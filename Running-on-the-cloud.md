@@ -1,6 +1,8 @@
-# Running BLAST+ on the cloud
+Please note the following when choosing computational resources to run BLAST.
 
-## Options
+* BLAST performs best when the BLAST database’s sequence data can fit into RAM.
+* BLAST must have enough disk space to store the BLAST databases and its results.
+* BLAST can run in multiple-threads, so multi-core machines can help speed up its processing.
 
 The following are ways to obtain and run BLAST+ on the cloud:
 
@@ -13,7 +15,7 @@ This is commonly referred to as VM or AMI (Amazon Machine Image). This option lo
 This is currently available in Google Cloud Platform (GCP).
 
 ### Docker Image
-The NCBI also provides Docker images in [Docker Hub][docker-hub] for
+The NCBI provides Docker images in [Docker Hub][docker-hub]. We strongly recommend you use these (as opposed to compiling/building your own) as these have been built to be lightweight and optimized to pre-fetch and load BLAST databases into RAM.
 
 * [BLAST+][docker-blast]
 * [MagicBLAST][docker-magicblast]
@@ -21,18 +23,11 @@ The NCBI also provides Docker images in [Docker Hub][docker-hub] for
 * [BLAST-workbench][docker-blastworkbench] (BLAST+, MagicBLAST, and EDirect in a single image)
 * [SRA toolkit][docker-sra]
 
-These have the benefits of ease of integration with other container and orchestrator technologies, as well as workflow languagues, but the data provisioning is up to the user to specify (see [[Gettging BLAST databases|Getting-BLAST-databases]]).
+These have the benefits of ease of integration with other container and orchestrator technologies, as well as workflow languagues, but the data provisioning is up to the user to specify (see [[Getting BLAST databases|Getting-BLAST-databases]]).
 
 ## Cost
 The costs associated with running BLAST in the cloud as discussed herein primarily involves compute, storage and network traffic.
 Cloud service providers typically offer free tier (e.g.: [GCP][free-tier-gcp], [AWS][free-tier-aws]) to help you get started.
-
-## Choosing computational resources
-Please note the following when choosing computational resources to run BLAST:
-
-* BLAST performs best when the BLAST database’s sequence data can fit into RAM.
-* BLAST must have enough disk space to store the BLAST databases and its results.
-* BLAST can run in multiple-threads, so multi-core machines can help speed up its processing.
 
 [blast_plus]: https://www.ncbi.nlm.nih.gov/books/NBK279690/
 [docker-blast]: https://hub.docker.com/r/ncbi/blast/
