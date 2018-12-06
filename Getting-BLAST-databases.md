@@ -20,11 +20,11 @@ Please see [data provisioning] in our Docker image documentation.
 
 ## End user provided BLAST databases
 If you want to BLAST against your own BLAST databases (in any enviroment), 
-please build your own BLAST databases using either [makeblastdb4cloud] or [makeblastdb],
+please build your BLAST databases using either [makeblastdb4cloud] or [makeblastdb],
 and make those BLAST databases available in `/blast/blastdb_custom`.
 
 
-### remote-fuser
+## remote-fuser
 The BLAST VM/AMI comes [pre-configured with BLAST databases][gcp-blastdbs]
 retrieved by this program. It is configured to download the most recent version of
 these BLAST databases at the time of the first search, but these BLAST
