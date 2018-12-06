@@ -1,9 +1,9 @@
 How one may go about accessing BLAST databases on the cloud varies depending on where the data comes from and the environment in which it runs.
 
-|Runtime<br>Environment / Data Source |  NCBI | User-provided |
+||Environment/Origin |  NCBI | User-provided ||
 |---|---|---|
-|VM/AMI | Pre-configured in `/blast/blastdb` | Install in `/blast/blastdb_custom`|
-|Docker| <ul><li>Download via [update_blastdb.pl] (now cloud aware!)</li><li>Configure remote-fuser</li><ul> | Build your own using:<br> <ul><li>[makeblastdb4cloud]</li><li>[makeblastdb]</li></ul> |
+|VM/AMI | Pre-configured in `/blast/blastdb` | Build your own using:<br> <ul><li>[makeblastdb4cloud]</li><li>[makeblastdb]</li></ul><br>Install in `/blast/blastdb_custom` |
+|Docker| <ul><li>Download via [update_blastdb.pl] (now cloud aware!)</li><li>Configure remote-fuser</li><ul> | Same as above | 
 
 ## NCBI provided BLAST databases
 
@@ -41,4 +41,4 @@ With this approach, please build your own BLAST databases using either [makeblas
 [update_blastdb.pl]: https://www.ncbi.nlm.nih.gov/books/NBK532645/
 [makeblastdb]: https://www.ncbi.nlm.nih.gov/books/NBK279688/
 [makeblastdb4cloud]: https://github.com/ncbi/makeblastdb4cloud
-[data provisiong]: https://github.com/ncbi/docker/tree/blast2.8.1/blast#data-provisioning
+[data provisioning]: https://github.com/ncbi/docker/tree/blast2.8.1/blast#data-provisioning

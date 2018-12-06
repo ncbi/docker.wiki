@@ -1,4 +1,4 @@
 # BLAST
 1. [[Running on the cloud|Running-on-the-cloud]]
 1. [[Getting BLAST databases|Getting-BLAST-databases]]
-1. [[BLAST-workbench cookbook|BLAST-workbench-cookbook]]
+1. [[Docker cookbook|docker-cookbook]]
