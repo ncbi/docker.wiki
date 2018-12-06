@@ -1,1 +1,3 @@
-Please see our [documentation on github](https://github.com/ncbi/docker/tree/blast2.8.1/blast#running-blast).
+Please see our [documentation on github][docker-blast-cookbook].
+
+[docker-blast-cookbook]: https://github.com/ncbi/docker/blob/master/blast/README.md#running-blast

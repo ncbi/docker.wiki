@@ -42,7 +42,7 @@ a Docker container.
 [update_blastdb.pl]: https://www.ncbi.nlm.nih.gov/books/NBK532645/
 [makeblastdb]: https://www.ncbi.nlm.nih.gov/books/NBK279688/
 [makeblastdb4cloud]: https://github.com/ncbi/makeblastdb4cloud
-[data provisioning]: https://github.com/ncbi/docker/tree/blast2.8.1/blast#data-provisioning
+[data provisioning]: https://github.com/ncbi/docker/blob/master/blast/README.md#data-provisioning
 [gcp-blastdbs]: https://ncbi.github.io/blast-cloud/blastdb/available-blastdbs-gcp.html
 [sra-toolkit-github]: https://github.com/ncbi/sra-tools
 [remote-fuser-ftp]: ftp://ftp.ncbi.nlm.nih.gov/blast/executables/remote-fuser/README.txt
