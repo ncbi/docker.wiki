@@ -4,7 +4,7 @@ where the data comes from and the environment in which it runs.
 |Environment/Origin |  NCBI | User-provided |
 |---|---|---|
 |VM/AMI | Pre-configured in `/blast/blastdb` | Build your own using:<br> <ul><li>[makeblastdb4cloud]</li><li>[makeblastdb]</li></ul>Install in `/blast/blastdb_custom` |
-|Docker| Obtain via:<br><ul><li>[update_blastdb.pl]</li><li>[[remote-fuser\|#remote-fuser]]</li><ul>Install in `/blast/blastdb_custom` | Same as above | 
+|Docker| Obtain via:<br><ul><li>[update_blastdb.pl]</li><li>[[remote-fuser\|Getting-blast-databases#remote-fuser]]</li></ul>Install in `/blast/blastdb_custom` | Same as above | 
 
 ## NCBI provided BLAST databases
 The BLAST databases available in Google Cloud Storage (GCS) can be found [here][gcp-blastdbs].
