@@ -1,6 +1,6 @@
 How one may go about accessing BLAST databases on the cloud varies depending on where the data comes from and the environment in which it runs.
 
-||Environment/Origin |  NCBI | User-provided ||
+|Environment/Origin |  NCBI | User-provided |
 |---|---|---|
 |VM/AMI | Pre-configured in `/blast/blastdb` | Build your own using:<br> <ul><li>[makeblastdb4cloud]</li><li>[makeblastdb]</li></ul><br>Install in `/blast/blastdb_custom` |
 |Docker| <ul><li>Download via [update_blastdb.pl] (now cloud aware!)</li><li>Configure remote-fuser</li><ul> | Same as above | 
