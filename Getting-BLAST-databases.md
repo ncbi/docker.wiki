@@ -37,7 +37,7 @@ database on disk and subsequent searches will be faster.
 
 `remote-fuser` is part of the [NCBI SRA Toolkit][sra-toolkit-github].
 You can download and install `remote-fuser` following [these instructions][remote-fuser-ftp] or via 
-a Docker container.
+a [Docker container][rmt-fuser-github].
 
 [update_blastdb.pl]: https://www.ncbi.nlm.nih.gov/books/NBK532645/
 [makeblastdb]: https://www.ncbi.nlm.nih.gov/books/NBK279688/
@@ -46,3 +46,4 @@ a Docker container.
 [gcp-blastdbs]: https://ncbi.github.io/blast-cloud/blastdb/available-blastdbs-gcp.html
 [sra-toolkit-github]: https://github.com/ncbi/sra-tools
 [remote-fuser-ftp]: ftp://ftp.ncbi.nlm.nih.gov/blast/executables/remote-fuser/README.txt
+[rmt-fuser-github]: https://github.com/ncbi/docker/blob/master/remote-fuser/README.md
