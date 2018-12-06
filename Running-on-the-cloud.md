@@ -34,7 +34,7 @@ Cloud service providers typically offer free tier (e.g.: [GCP][free-tier-gcp], [
 [docker-magicblast]: https://hub.docker.com/r/ncbi/magicblast/
 [docker-edirect]: https://hub.docker.com/r/ncbi/edirect/
 [docker-blastworkbench]: https://hub.docker.com/r/ncbi/blast-workbench/
-[docker-sra]: https://hub.docker.com/u/christiam/sra-toolkit
+[docker-sra]: https://hub.docker.com/r/christiam/sra-toolkit/
 [docker-hub]: https://hub.docker.com/u/ncbi/
 [free-tier-gcp]: https://cloud.google.com/free/
 [free-tier-aws]: https://aws.amazon.com/free/
