@@ -39,7 +39,7 @@ database on disk and subsequent searches will be faster.
 You can download and install `remote-fuser` following [these instructions][remote-fuser-ftp] or via 
 a [Docker container][rmt-fuser-github].
 
-[update_blastdb.pl]: https://www.ncbi.nlm.nih.gov/books/NBK532645/
+[update_blastdb.pl]: https://github.com/ncbi/docker/blob/master/blast/README.md#install-ncbi-provided-blast-databases
 [makeblastdb]: https://www.ncbi.nlm.nih.gov/books/NBK279688/
 [makeblastdb4cloud]: https://github.com/ncbi/makeblastdb4cloud
 [data provisioning]: https://github.com/ncbi/docker/blob/master/blast/README.md#data-provisioning
