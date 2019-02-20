@@ -6,4 +6,4 @@
 
 
 [blast-docker-hub]: https://hub.docker.com/r/ncbi/blast
-[blast-docker-cookbook]: https://github.com/ncbi/docker/blob/master/blast/README.md
+[blast-docker-cookbook]: https://github.com/ncbi/docker/blob/master/blast/README.md#how-to-use-this-image
